@@ -1,0 +1,8 @@
+Vorlese-Stimmen im Classroom (laufen vollständig im Browser, kein Text verlässt das Gerät)
+
+- Piper TTS (rhasspy/piper), MIT-Lizenz – https://github.com/rhasspy/piper
+- piper-tts-web (Poket-Jony), MIT-Lizenz – https://github.com/Poket-Jony/piper-tts-web
+- ONNX Runtime Web, MIT-Lizenz – https://github.com/microsoft/onnxruntime
+- espeak-ng (Aussprache-Regeln, in piper_phonemize), GPL-3.0 – Quellcode: https://github.com/espeak-ng/espeak-ng und https://github.com/rhasspy/piper-phonemize
+- Deutsche Stimme «Thorsten» (de-thorsten-low), Thorsten Müller, CC0 – https://www.thorsten-voice.de
+- Französische Stimme «SIWIS» (fr-siwis-low), SIWIS French Speech Synthesis Database, CC BY 4.0 – https://datashare.ed.ac.uk/handle/10283/2353
